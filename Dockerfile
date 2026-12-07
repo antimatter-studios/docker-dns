@@ -1,6 +1,6 @@
 # A fixed release rather than :latest, so a build is reproducible and Dependabot
 # proposes each upgrade as a pull request that CI tests first.
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL MAINTAINER="Chris Thomas <chris.alex.thomas@gmail.com>"
 
